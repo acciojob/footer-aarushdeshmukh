@@ -1,1 +1,38 @@
 /* your code here */
+body { margin: 0; font-family: Arial, sans-serif; }
+
+footer { background: #0d0d12; color: white; }
+
+.content { padding: 30px; }
+
+.top, .link-boxes, .bottom-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo_name { font-size: 30px; }
+
+.media-icons a {
+  display: inline-block;
+  width: 36px;
+  line-height: 36px;
+  margin-left: 8px;
+  text-align: center;
+  border-radius: 50%;
+  background: #1877f2;
+}
+
+.media-icons a:nth-child(2) { background: #1da1f2; }
+.media-icons a:nth-child(3) { background: #e4405f; }
+.media-icons a:nth-child(4) { background: #0077b5; }
+.media-icons a:nth-child(5) { background: #ff0000; }
+
+ul { list-style: none; padding: 0; line-height: 2; }
+
+li:first-child { font-size: 18px; font-weight: bold; }
+
+a { color: white; text-decoration: none; }
+
+.bottom-details { background: #1c222b; padding: 20px 30px; }
